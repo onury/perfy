@@ -3,11 +3,7 @@
  *  callers can branch on `error.code` instead of matching message strings.
  */
 export type PerfyErrorCode =
-  | 'NAME_REQUIRED'
-  | 'NO_INSTANCE'
-  | 'NOT_STARTED'
-  | 'INVALID_CALLBACK'
-  | 'NO_CLOCK';
+  'NAME_REQUIRED' | 'NO_INSTANCE' | 'NOT_STARTED' | 'INVALID_CALLBACK' | 'NO_CLOCK';
 
 /**
  *  Error thrown by Perfy for every failure case, carrying a stable
